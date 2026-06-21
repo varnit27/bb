@@ -1,0 +1,21 @@
+name: TDS Assignment Action
+
+# This tells GitHub to run the action whenever you push code, 
+# or manually via the Actions tab (workflow_dispatch)
+on:
+  push:
+    branches:
+      - main
+      - master
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+        
+      # Here is the required step with your exact email
+      - name: 23f3000843@ds.study.iitm.ac.in
+        run: echo "Hello, grading script! My action is running."
