@@ -26,5 +26,5 @@ jobs:
         run: |
           pytest test_release_gate.py
 
-      - name: TDS identity: 23f3000843@ds.study.iitm.ac.in
+      - name: "TDS identity: 23f3000843@ds.study.iitm.ac.in"
         run: echo "Identity and tests verified successfully."
